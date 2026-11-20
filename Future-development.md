@@ -14,4 +14,4 @@ Los siguientes puntos son trabajo pendiente y no deben describirse como funcione
 | GPS/RTC | Confirmar una RMC válida, sincronización y lectura de comprobación del RTC; definir cómo se integrará la hora. |
 | Protocolo | Corregir/verificar el parser de edad de muestra y acordar qué campos se publicarán realmente antes de ampliar el mapa. |
 
-Este documento no especifica procedimientos para energizar el motor o la etapa de potencia. Consulta [estado actual](Current-status.md) y [seguridad/alcance](Home.md).
+Este documento no especifica procedimientos para energizar el motor o la etapa de potencia. Consulta [[Current-status|estado actual]] y [[Home|seguridad/alcance]].

@@ -1,6 +1,6 @@
 # Desarrollo (documento histórico/reemplazado)
 
-> **Clasificación: histórico o reemplazado.** Estas instrucciones pertenecen a una etapa anterior y no constituyen el procedimiento vigente de desarrollo o despliegue. Conservadas como antecedente; consulta [estado actual](Current-status.md) y [firmware EDU-CIAA](EDU-CIAA-firmware.md).
+> **Clasificación: histórico o reemplazado.** Estas instrucciones pertenecen a una etapa anterior y no constituyen el procedimiento vigente de desarrollo o despliegue. Conservadas como antecedente; consulta [[Current-status|estado actual]] y [[EDU-CIAA-firmware|firmware EDU-CIAA]].
 
 ## Compilar
 

@@ -23,14 +23,14 @@ El estado descrito es un demostrador basado en EDU-CIAA, FreeRTOS, Modo Simulado
 
 | Documento | Clasificación | Observación |
 |---|---|---|
-| [Home](Home.md) | Vigente | Portada y navegación actualizadas. |
-| [Architecture](Architecture.md) | Vigente | Refleja el recorrido actual, sin gateway ESP32 principal. |
-| [Architecture-historica](Architecture-historica.md) | Histórico o reemplazado | Preserva la propuesta anterior con advertencia de que no describe el estado actual. |
-| [Protocolo-Modbus-RTU](Protocolo-Modbus-RTU.md) | Vigente | Reducido a lo respaldado por el esclavo EDU-CIAA y el cliente Raspberry Pi. |
-| [Measurement-model](Measurement-model.md) | Parcialmente vigente | Magnitudes y estados simulados existen; no todos los metadatos están expuestos por el protocolo actual. |
-| [Development](Development.md) | Histórico o reemplazado | Conservado, pero sus instrucciones son de una etapa previa. |
-| [Roadmap](Roadmap.md) | Histórico o reemplazado | Conservado como planificación anterior; no equivale al plan vigente. |
-| [Protocolo-Modbus-RTU-historico](Protocolo-Modbus-RTU-historico.md) | Histórico o reemplazado | Se preserva la propuesta anterior separada de la especificación vigente. |
+| [[Home|Home]] | Vigente | Portada y navegación actualizadas. |
+| [[Architecture|Architecture]] | Vigente | Refleja el recorrido actual, sin gateway ESP32 principal. |
+| [[Architecture-historica|Architecture-historica]] | Histórico o reemplazado | Preserva la propuesta anterior con advertencia de que no describe el estado actual. |
+| [[Protocolo-Modbus-RTU|Protocolo-Modbus-RTU]] | Vigente | Reducido a lo respaldado por el esclavo EDU-CIAA y el cliente Raspberry Pi. |
+| [[Measurement-model|Measurement-model]] | Parcialmente vigente | Magnitudes y estados simulados existen; no todos los metadatos están expuestos por el protocolo actual. |
+| [[Development|Development]] | Histórico o reemplazado | Conservado, pero sus instrucciones son de una etapa previa. |
+| [[Roadmap|Roadmap]] | Histórico o reemplazado | Conservado como planificación anterior; no equivale al plan vigente. |
+| [[Protocolo-Modbus-RTU-historico|Protocolo-Modbus-RTU-historico]] | Histórico o reemplazado | Se preserva la propuesta anterior separada de la especificación vigente. |
 
 Las páginas nuevas de esta Wiki documentan el estado vigente, la integración en curso, las propuestas futuras y los antecedentes por separado. Ningún documento se deja pendiente de reescritura en esta reorganización.
 
@@ -39,4 +39,4 @@ Las páginas nuevas de esta Wiki documentan el estado vigente, la integración e
 - [Firmware principal](../../app/src/app.c)
 - [Servidor Raspberry Pi](../../raspberry-pi/app/bpga_server.py)
 - [Resumen corregido de la prueba de 30 minutos](../../evidencias/prueba-integral-30m/resultado_corregido.txt)
-- [Alcance de pruebas y limitaciones](Testing-and-validation.md)
+- [[Testing-and-validation|Alcance de pruebas y limitaciones]]
