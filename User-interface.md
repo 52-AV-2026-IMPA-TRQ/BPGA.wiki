@@ -17,6 +17,6 @@ La barra inferior permite seleccionar las cuatro vistas. Las flechas izquierda/d
 
 Al recibir datos válidos, el indicador muestra **BANCO CONECTADO**. Tras 800 ms sin recepción válida, la página señala **DATOS CONGELADOS**. A los 2 s desde la última recepción válida, muestra **COMUNICACIÓN PERDIDA**. Si aún no se ha recibido ningún dato válido, muestra inmediatamente **SIN COMUNICACIÓN / SIN DATOS VÁLIDOS**. Los valores visuales se conservan; no se sustituyen por mediciones nuevas ni se deben considerar vigentes durante una pérdida.
 
-El estado visible refleja conectividad y validez de datos del software, no confirma que exista un motor/generador operativo. Las mediciones de la configuración documentada proceden del simulador. La edad de muestra que muestra Diagnóstico depende del campo recibido por la API; véase la discrepancia de parser en [[Protocolo-Modbus-RTU|Protocolo Modbus RTU]].
+El estado visible refleja conectividad y validez de datos del software, no confirma que exista un motor/generador operativo. Las mediciones de la configuración documentada proceden del simulador. La edad de muestra que muestra Diagnóstico depende del campo recibido por la API; véase la discrepancia de parser en [[Protocolo Modbus RTU|Protocolo-Modbus-RTU]].
 
 Implementación: [interfaz y estados](../../raspberry-pi/web/index.html), [API](../../raspberry-pi/app/bpga_server.py), [lanzador de quiosco](../../raspberry-pi/kiosk/kiosk.sh).

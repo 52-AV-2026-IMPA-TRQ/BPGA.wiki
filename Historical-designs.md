@@ -13,9 +13,9 @@ Esta página clasifica propuestas anteriores. Ninguna de las opciones siguientes
 
 Los documentos previos se preservan y etiquetan:
 
-- [[Architecture-historica|Arquitectura previa]] se conserva como antecedente; sus afirmaciones de control/protección no están verificadas y no describen la arquitectura o las protecciones actuales.
-- [[Protocolo-Modbus-RTU-historico|Propuesta Modbus antigua]] se conserva íntegra con aviso de que no es la especificación vigente.
-- [[Roadmap|Hoja de ruta antigua]] y [[Development|guía de desarrollo antigua]] siguen disponibles como antecedentes, no como instrucciones actuales.
-- [[Measurement-model|Modelo de mediciones]] es parcialmente vigente: conserva magnitudes y estados simulados, pero no define por completo la interfaz actual.
+- [[Arquitectura previa|Architecture-historica]] se conserva como antecedente; sus afirmaciones de control/protección no están verificadas y no describen la arquitectura o las protecciones actuales.
+- [[Propuesta Modbus antigua|Protocolo-Modbus-RTU-historico]] se conserva íntegra con aviso de que no es la especificación vigente.
+- [[Hoja de ruta antigua|Roadmap]] y [[guía de desarrollo antigua|Development]] siguen disponibles como antecedentes, no como instrucciones actuales.
+- [[Modelo de mediciones|Measurement-model]] es parcialmente vigente: conserva magnitudes y estados simulados, pero no define por completo la interfaz actual.
 
 Los detalles comparativos, fechas de selección y resultados técnicos de ADS1115, Arduino Uno y Raspberry Pi Pico no pueden verificarse en la documentación inspeccionada y quedan pendientes de confirmación; no se infieren aquí.

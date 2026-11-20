@@ -1,6 +1,6 @@
 # Arquitectura anterior (histórica/reemplazada)
 
-> **Antecedente, no arquitectura vigente.** Esta página preserva el contenido de la antigua propuesta de arquitectura. Sus afirmaciones sobre adquisición real, autoridad de seguridad y protección no deben tomarse como implementadas ni validadas. La arquitectura vigente está en [[Architecture|Architecture.md]].
+> **Antecedente, no arquitectura vigente.** Esta página preserva el contenido de la antigua propuesta de arquitectura. Sus afirmaciones sobre adquisición real, autoridad de seguridad y protección no deben tomarse como implementadas ni validadas. La arquitectura vigente está en [[Architecture.md|Architecture]].
 
 ## Capas propuestas en el documento anterior
 
@@ -26,4 +26,4 @@ Raspberry Pi 3B / navegador kiosco
 
 La propuesta anterior afirmaba que la protección y el control temporal permanecerían en la EDU-CIAA. Esa afirmación no prueba que tales protecciones estén implementadas: el firmware actual documentado opera en Modo Simulador y no valida la etapa electromecánica o de potencia.
 
-Consulta [[Historical-designs|diseños históricos]] para el estado de las alternativas y [[Current-status|estado actual]] para la implementación confirmada.
+Consulta [[diseños históricos|Historical-designs]] para el estado de las alternativas y [[estado actual|Current-status]] para la implementación confirmada.

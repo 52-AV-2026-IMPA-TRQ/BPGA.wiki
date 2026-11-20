@@ -24,7 +24,7 @@ La EDU-CIAA genera el snapshot simulado y responde las lecturas Modbus. La Raspb
 | Chromium | Presenta la página web en modo kiosco; no ejecuta el lazo de adquisición. |
 | GPS L86 | Integración en curso por USART3; aún no se publica en el mapa Modbus. |
 
-No hay un ESP32 como gateway principal en el flujo actual. La arquitectura tampoco incluye adquisición física completa, motor, generador energizado, cargas, PLC, regulador de excitación ni etapa de potencia validada. Consulta [[Current-status|estado actual]], [[Raspberry-Pi-supervisor|supervisor]] y [[Historical-designs|antecedentes históricos]].
+No hay un ESP32 como gateway principal en el flujo actual. La arquitectura tampoco incluye adquisición física completa, motor, generador energizado, cargas, PLC, regulador de excitación ni etapa de potencia validada. Consulta [[estado actual|Current-status]], [[supervisor|Raspberry-Pi-supervisor]] y [[antecedentes históricos|Historical-designs]].
 
 ## Límites
 

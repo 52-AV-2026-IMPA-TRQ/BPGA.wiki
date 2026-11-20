@@ -1,18 +1,18 @@
 # BPGA
 
-- [[Home|Inicio]]
+- [[Inicio|Home]]
 - **Arquitectura y estado**
-  - [[Architecture|Arquitectura]]
-  - [[Current-status|Estado actual]]
+  - [[Arquitectura|Architecture]]
+  - [[Estado actual|Current-status]]
 - **Firmware y comunicación**
-  - [[Simulation-mode|Modo Simulador]]
-  - [[EDU-CIAA-firmware|Firmware EDU-CIAA]]
-  - [[Protocolo-Modbus-RTU|Protocolo Modbus RTU]]
+  - [[Modo Simulador|Simulation-mode]]
+  - [[Firmware EDU-CIAA|EDU-CIAA-firmware]]
+  - [[Protocolo Modbus RTU|Protocolo-Modbus-RTU]]
 - **Supervisión**
-  - [[Raspberry-Pi-supervisor|Supervisor Raspberry Pi]]
-  - [[User-interface|Interfaz de usuario]]
-  - [[GPS-L86-and-RTC|GPS L86 y RTC]]
+  - [[Supervisor Raspberry Pi|Raspberry-Pi-supervisor]]
+  - [[Interfaz de usuario|User-interface]]
+  - [[GPS L86 y RTC|GPS-L86-and-RTC]]
 - **Validación y evolución**
-  - [[Testing-and-validation|Pruebas y validación]]
-  - [[Future-development|Desarrollo futuro]]
-  - [[Historical-designs|Diseños históricos]]
+  - [[Pruebas y validación|Testing-and-validation]]
+  - [[Desarrollo futuro|Future-development]]
+  - [[Diseños históricos|Historical-designs]]

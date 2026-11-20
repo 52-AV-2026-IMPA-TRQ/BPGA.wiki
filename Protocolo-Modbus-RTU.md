@@ -2,7 +2,7 @@
 
 ## Alcance verificado
 
-Esta página sustituye la propuesta anterior, preservada en [[Protocolo-Modbus-RTU-historico|Protocolo-Modbus-RTU-historico.md]]. Documenta solo la comunicación que el firmware y el supervisor actuales usan: lectura de un snapshot simulado. No es una especificación de escritura de consignas o control del banco.
+Esta página sustituye la propuesta anterior, preservada en [[Protocolo-Modbus-RTU-historico.md|Protocolo-Modbus-RTU-historico]]. Documenta solo la comunicación que el firmware y el supervisor actuales usan: lectura de un snapshot simulado. No es una especificación de escritura de consignas o control del banco.
 
 ## Enlace serial
 

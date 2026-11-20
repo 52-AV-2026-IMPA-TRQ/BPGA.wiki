@@ -14,18 +14,18 @@ La integración GPS L86 está en curso: hay recepción UART y de mensajes RMC va
 
 ## Navegación
 
-- [[Architecture|Arquitectura vigente]]
-- [[Current-status|Estado actual y matriz]]
-- [[Simulation-mode|Modo Simulador]]
-- [[EDU-CIAA-firmware|Firmware EDU-CIAA]]
-- [[Protocolo-Modbus-RTU|Protocolo Modbus RTU]]
-- [[Raspberry-Pi-supervisor|Supervisor Raspberry Pi]]
-- [[User-interface|Interfaz de usuario]]
-- [[GPS-L86-and-RTC|GPS L86 y RTC]]
-- [[Testing-and-validation|Pruebas y validación]]
-- [[Future-development|Desarrollo futuro]]
-- [[Historical-designs|Diseños históricos]]
-- [[_Sidebar|Índice lateral]]
+- [[Arquitectura vigente|Architecture]]
+- [[Estado actual y matriz|Current-status]]
+- [[Modo Simulador|Simulation-mode]]
+- [[Firmware EDU-CIAA|EDU-CIAA-firmware]]
+- [[Protocolo Modbus RTU|Protocolo-Modbus-RTU]]
+- [[Supervisor Raspberry Pi|Raspberry-Pi-supervisor]]
+- [[Interfaz de usuario|User-interface]]
+- [[GPS L86 y RTC|GPS-L86-and-RTC]]
+- [[Pruebas y validación|Testing-and-validation]]
+- [[Desarrollo futuro|Future-development]]
+- [[Diseños históricos|Historical-designs]]
+- [[Índice lateral|_Sidebar]]
 
 ## Seguridad y lectura de estados
 

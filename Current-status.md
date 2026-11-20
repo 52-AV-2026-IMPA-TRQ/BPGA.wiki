@@ -39,4 +39,4 @@ Las páginas nuevas de esta Wiki documentan el estado vigente, la integración e
 - [Firmware principal](../../app/src/app.c)
 - [Servidor Raspberry Pi](../../raspberry-pi/app/bpga_server.py)
 - [Resumen corregido de la prueba de 30 minutos](../../evidencias/prueba-integral-30m/resultado_corregido.txt)
-- [[Testing-and-validation|Alcance de pruebas y limitaciones]]
+- [[Alcance de pruebas y limitaciones|Testing-and-validation]]

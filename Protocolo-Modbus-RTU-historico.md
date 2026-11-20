@@ -1,4 +1,4 @@
-> **Documento histórico/reemplazado; no usar como especificación vigente.** El contenido conserva una propuesta anterior, no verificada contra el firmware actual. La especificación auditada actual está en [[Protocolo-Modbus-RTU|Protocolo-Modbus-RTU.md]]. Véase [[Historical-designs|diseños históricos]].
+> **Documento histórico/reemplazado; no usar como especificación vigente.** El contenido conserva una propuesta anterior, no verificada contra el firmware actual. La especificación auditada actual está en [[Protocolo-Modbus-RTU.md|Protocolo-Modbus-RTU]]. Véase [[diseños históricos|Historical-designs]].
 
 # Protocolo Modbus RTU BPGA (propuesta histórica)
 
